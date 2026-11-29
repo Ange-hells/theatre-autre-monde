@@ -5,17 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact – Théâtre de l'Autre Monde</title>
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link href="../assets/images/Logo_TAM_2026.png" rel="icon">
 </head>
 <body>
 
 <header class="site-header">
- <div class="logo-row">
-      <a href="../index.html" aria-label="Retour à l'accueil"></a><img src="../assets/images/logo-tam.jpg" alt="Logo TAM – Théâtre de l'Autre Monde" class="logo">
-      <div class="title-block">
-        <p class="brand-title"><span class="purple">Théâtre</span> <span class="orange">de l'Autre</span> <span class="red">Monde</span></p>
-        <p class="brand-subtitle"><span class="vertF">Spectacles </span><span class="vertC">multigénérationnels</span></p>
-      </div>
+  <div class="logo-row">
+    <a href="index.html" aria-label="Retour à l'accueil">
+      <img src="../assets/images/Logo_TAM_2026.png"
+            alt="Logo TAM – Théâtre de l'Autre Monde" class="logo">
+    </a>
+    <div class="title-block">
+      <span class="titre-position">
+        <img src="../assets/images/Théâtre_de_l’Autre_Monde_en_élégance.png"
+            alt="Théâtre de l'Autre Monde"
+            class="brand-title-image">
+      </span>
+      <p class="brand-subtitle">
+        <span class="blanc">Un voyage dans l'</span>
+        <span class="rouge">Autre </span>
+        <span class="blanc">Monde  -  Un voyage dans</span>
+        <span class="rouge">NOTRE </span>
+        <span class="blanc">Monde</span>
+      </p>
     </div>
+  </div>
   <nav class="main-nav">
     <a href="../index.html">Accueil</a>
     <a href="spectacles.html">Spectacles</a>
@@ -31,7 +46,7 @@
   <div class="content-card">
     <div class="contact-layout">
       <div class="contact-info">
-        <h2>Contactez-nous</h2>
+        <h2>Demander un devis</h2>
         <p><strong>Théâtre de l'Autre Monde</strong></p>
         <p>Stéphane THOMASSET</p>
         <p>3 rue du Docteur Amodru<br>26240 Saint-Vallier</p>
@@ -40,14 +55,14 @@
       </div>
 
       <form id="contact-form" class="contact-form">
-        <h3>Merci de remplir le formulaire</h3>
+        <h3>Dites-nous quel spectacle vous intéresse, où et quand. Nous revenons vers vous avec une proposition.</h3>
         <div class="form-row">
           <div class="form-group">
-            <label for="nom">Nom - Prénom *</label>
+            <label for="nom">Nom & Prénom *</label>
             <input type="text" id="nom" name="nom" required>
           </div>
           <div class="form-group">
-            <label for="structure">Structure</label>
+            <label for="structure">Structure ou Organisateur *</label>
             <input type="text" id="structure" name="structure">
           </div>
         </div>
@@ -57,16 +72,48 @@
             <input type="email" id="email" name="email" required>
           </div>
           <div class="form-group">
-            <label for="adresse">Adresse *</label>
-            <input type="text" id="adresse" name="adresse" required>
+            <label for="adresse">Le spectacle ou l'animation souhaités *</label>
+            <select>
+              <option value=""></option>
+              <option value="">Bergerac</option>
+              <option value="">Dis-moi, Doudou... ?</option>
+              <option value="">Miroir, mon beau miroir</option>
+              <option value="">L'Astronautre</option>
+              <option value="">Si La Fontaine m'était conté ?</option>
+              <option value="">Entre-sort</option>
+              <option value="">Spectacle de rue</option>
+              <option value="">Animations</option>
+              <option value="">Plusieurs, à définir</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="Date">Date ou période envisagée *</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+          <div class="form-group">
+            <label for="commune">Code postal et commune *</label>
+            <input type="text" id="commune" name="commune" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="tel">Téléphone</label>
+            <input type="tel" id="tel" name="tel">
+          </div>
+          <div class="form-group">
+            <label for="lieu">En salle, en rue ou les deux</label>
+            <select id="lieu" name="lieu">
+              <option value=""></option>
+              <option value="Salle">En salle</option>
+              <option value="Rue">En rue</option>
+              <option value="Salle&Rue">Les deux</option>
+            </select>
           </div>
         </div>
         <div class="form-group">
-          <label for="tel">Téléphone</label>
-          <input type="tel" id="tel" name="tel">
-        </div>
-        <div class="form-group">
-          <label for="message">Votre message</label>
+          <label for="message">Votre projet en quelques mots</label>
           <textarea id="message" name="message"></textarea>
         </div>
         <button type="submit" class="btn-submit">Envoyer</button>

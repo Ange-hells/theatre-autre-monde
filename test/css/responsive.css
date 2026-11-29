@@ -1,0 +1,94 @@
+/* ---------- Responsive ---------- */
+/* @media (max-width: 800px) {
+
+  .site-header,
+  .main-content,
+  .site-footer {
+    width: min(100% - 28px, 840px);
+  }
+
+  .logo-row {
+    gap: 15px;
+  }
+
+  .logo {
+    width: 125px;
+    height: auto;
+  }
+
+  .brand-title-image {
+    max-height: 95px;
+  }
+} */
+
+/* @media (max-width: 600px) {
+  body {
+    background-attachment: scroll;
+    background-position: center top;
+  }
+
+  .logo-row {
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 5px;
+    padding: 8px 0;
+  }
+
+  .logo {
+    width: 115px;
+    height: 95px;
+  }
+
+  .title-block {
+    width: 100%;
+  }
+
+  .brand-title-image {
+    width: min(100%, 430px);
+    max-height: none;
+    object-position: center;
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+    border-radius: 8px;
+  }
+
+  .main-nav a {
+    flex: 1 1 33.333%;
+    border-bottom: 1px solid rgba(220, 215, 230, .35);
+    font-size: 11px;
+    white-space: normal;
+  }
+
+  .main-content {
+    width: calc(100% - 28px);
+  }
+
+  .content-card {
+    min-height: 0;
+    padding: 18px 0 30px;
+  }
+
+  .welcome-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .welcome-text h2 {
+    margin-bottom: 22px;
+  }
+
+  .welcome-text p {
+    margin-bottom: 18px;
+  }
+
+  .slide img {
+    height: auto;
+    max-height: 300px;
+  }
+
+  .content-card>p.text-center {
+    margin: 28px 0 24px !important;
+  }
+} */
