@@ -598,7 +598,8 @@ border-right: 0;
 }
 
 .contact-form {
-  background: #fff;
+  background: #0805189f;
+  border: 1px solid var(--accent);
   padding: 1rem;
   border-radius: 10px;
   box-shadow: 0 3px 12px rgba(0,0,0,0.1);
@@ -627,7 +628,7 @@ border-right: 0;
   font-size: 0.88rem;
   font-weight: 600;
   margin-bottom: 0.25rem;
-  color: #3d2a14;
+  color: var(--text-light);
 }
 
 .form-group input,
@@ -635,7 +636,7 @@ border-right: 0;
 .form-group select {
   width: 100%;
   padding: 0.6rem 0.6rem;
-  border: 1px solid var(--accent)/*#c9a86c*/; 
+  border: 2px solid var(--accent)/*#c9a86c*/; 
   border-radius: 6px;
   font-size: 0.95rem;
   font-family: inherit;
@@ -697,6 +698,20 @@ border-right: 0;
 .back-link:hover {
   text-decoration: underline;
 }
+
+/* Technical sheet */
+.tech-sheet{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tech-sheet img {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
 
 /* ---------- Responsive ----------
 @media (max-width: 800px) {
