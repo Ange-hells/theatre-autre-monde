@@ -27,7 +27,7 @@
   --font_3: normal normal normal 16px/1.4em arial,'ｍｓ ｐゴシック','ms pgothic','돋움',dotum,helvetica,sans-serif;
   --font_4: italic normal normal 14px/1.4em 'times new roman',times,serif;
   --font_5: normal normal normal 13px/1.4em 'open sans',sans-serif;
-  
+
   scrollbar-width: none;
 }
 
@@ -95,11 +95,11 @@ body {
 }
 
 .brand-title {
-  margin: 0; 
-  font-size: clamp(24px, 3.2vw, 34px); 
+  margin: 0;
+  font-size: clamp(24px, 3.2vw, 34px);
   font-weight: 400;
-  letter-spacing: .27em; 
-  line-height: 1.35; 
+  letter-spacing: .27em;
+  line-height: 1.35;
   white-space: nowrap;
 }
 
@@ -125,7 +125,7 @@ body {
 }
 
 .brand-subtitle {
-  margin: 0; 
+  margin: 0;
   font-size: clamp(13px, 1.6vw, 19px);
   text-align: center;
   font-family: cormorantgaramond-light, cormorantgaramond, cormorant garamond, serif;
@@ -636,7 +636,7 @@ border-right: 0;
 .form-group select {
   width: 100%;
   padding: 0.6rem 0.6rem;
-  border: 2px solid var(--accent)/*#c9a86c*/; 
+  border: 2px solid var(--accent)/*#c9a86c*/;
   border-radius: 6px;
   font-size: 0.95rem;
   font-family: inherit;
