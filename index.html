@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="../css/responsive.css">
   <link href="assets/images/Logo_TAM_2026.png" rel="icon">
+  <script> const firstLoad = true; </script>
 </head>
 <body>
   <header class="site-header">
@@ -42,6 +43,7 @@
     </nav>
   </header>
   <main class="main-content">
+    <div id="loader"></div>
     <div class="content-card">
       <div class="welcome-grid">
         <div class="welcome-text">
@@ -69,14 +71,10 @@
                 <img src="assets/images/Accueil/Miroir.jpg" alt="Image 5">
               </div>
             </div>
-            <!-- Conteneur pour les boutons de navigation -->
             <div class="carousel-controls">
-              <!-- Bouton pour passer à la diapositive précédente -->
               <button id="prev">←</button>
-              <!-- Bouton pour passer à la diapositive suivante -->
               <button id="next">→</button>
             </div>
-            <!-- Conteneur pour les points de navigation -->
             <div class="carousel-dots"></div>
           </div>
         </div>
@@ -92,7 +90,20 @@
     © 2002 – 2026 par le Théâtre de l'Autre Monde &nbsp;–&nbsp; Spectacles de marionnettes &nbsp;–&nbsp;
     <a href="page/mention.html">Mentions légales</a>
   </footer>
-  <!-- <script src="js/app.js"></script> -->
+  <script src="js/app.js"></script>
   <script src="js/carrousel.js"></script>
+  <script>
+    window.addEventListener("load", () => {
+      const loader = document.getElementById("loader");
+      const content = document.getElementById("content");
+
+      // Délai minimal (en ms) pour laisser l'animation se jouer
+      setTimeout(() => {
+          loader.classList.add("hidden");
+          content.classList.add("visible");
+      }, 2300);
+
+    });
+  </script>
 </body>
 </html>
