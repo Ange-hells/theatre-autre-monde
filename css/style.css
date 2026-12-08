@@ -6,7 +6,7 @@
   --text-muted: #e2d4c2;
   --text-creme: ​#fce9b2;
   --text-light: #d8d2df;
-  --text-dark: #2c1a08;
+  --text-dark: #3b393c;
 
   --accent: #c9a227;
   --gold: #ffd700;
@@ -281,21 +281,21 @@ border-right: 0;
   line-height: 1.35;
 }
 
-.container {
-  overflow: hidden;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.603);
-  border-radius: 8px;
-}
+/* .container {
+
+} */
 
 .carousel {
   position: relative;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.603);
+  border-radius: 8px;
 }
 
 .carousel-inner {
   display: flex;
   overflow: hidden;
   flex-wrap: nowrap;
-  overflow: hidden;
 }
 
 .slide {
@@ -357,14 +357,10 @@ border-right: 0;
     border: 10px solid #f8e7ce;
 }
 
-/* .intro-block { */
-  /* padding: 1.3rem 1.4rem; */
-  /* border-radius: 10px; */
-  /* margin-top: 0.5rem; */
-  /* margin: 0;
-  padding: 0; */
-  /* background: #00000000; */
-/* } */
+.carousel-controls .hidden,
+.carousel-dots .hidden {
+  display: hidden;
+}
 
 .intro-block p {
   margin-bottom: 0.7rem;
@@ -372,10 +368,6 @@ border-right: 0;
   font-size: 14px;
   line-height: 1.35;
 }
-
-/* .intro-block p:last-child { */
-  /* margin-bottom: 0; */
-/* }  */
 
 /* Spectacles grid */
 .spectacles-grid {
@@ -533,6 +525,75 @@ border-right: 0;
   font-size: 0.92rem;
   color: var(--text-light)
 }
+
+/* Detail page animation */
+/* .animation {
+  display: flex;
+} */
+
+.animations-detail {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.animations-textchateau {
+  width: 490px;
+  margin-left: 10px;
+  margin-top: -10px;
+}
+
+.animations-container,
+.animations-textballon {
+  width: 390px;
+}
+
+.animations-textpeluche {
+  margin-left: 10px;
+}
+
+.animations-detail img {
+  border-radius: var(--radius);
+}
+
+/* .animations-detail .poster {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+} */
+
+.animations-detail h2 {
+  font-size: 1.6rem;
+  color: var(--accent);
+  margin-bottom: 0.3rem;
+  margin-top: -5px;
+}
+
+.animations-detail em {
+  font-size: 0.8rem;
+  color: var(--text-dark);
+
+}
+
+/* .animations-detail .type {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 1rem;
+} */
+
+.animations-detail p {
+  margin-bottom: 0.85rem;
+  color: var(--text-light);
+}
+
+/* .animations-detail .credits {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+  color: var(--text-creme);
+  font-style: italic;
+} */
 
 /* Références */
 .ref-section {
