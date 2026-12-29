@@ -982,45 +982,6 @@ border-right: 0;
   opacity: .65;
 }
 
-/* ---------- Responsive ----------
-@media (max-width: 800px) {
-  .welcome-grid,
-  .spectacle-detail,
-  .contact-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .spectacle-detail .poster {
-    max-width: 260px;
-    margin: 0 auto;
-    display: block;
-  }
-
-  .form-row {
-    grid-template-columns: 1fr;
-  }
-
-  .logo {
-    width: 100px;
-  }
-}
-
-@media (max-width: 520px) {
-  .main-nav a {
-    padding: 0.42rem 0.85rem;
-    font-size: 0.82rem;
-  }
-
-  .content-card {
-    padding: 1.3rem 1rem 1.6rem;
-  }
-
-  .ribbon {
-    font-size: 1.05rem;
-    padding: 0.4rem 1.4rem;
-  }
-} */
-
 /* Utility */
 .text-center { text-align: center; }
 .mt-1 { margin-top: 1rem; }
