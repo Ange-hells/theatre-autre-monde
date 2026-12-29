@@ -1,0 +1,78 @@
+RAPPORT DE VERIFICATION DES LIENS — theatre-autre-monde
+Genere le 2026-12-29 — script : node test/check-liens.mjs .
+
+30 pages HTML analysees depuis index.html — 846 references locales verifiees — 129 occurrences cassees (79 liens uniques) sur 29 pages.
+
+=== 1. Lien logo « Retour accueil » (index.html) mal relatif — pages dans /page/ et sous-dossiers ===
+Le logo pointe vers index.html (relatif au dossier courant) au lieu de ../index.html ou ../../index.html.
+Pages concernees :
+    page/spectacles.html,
+    page/entre-sort.html,
+    page/rue.html,
+    page/animations.html,
+    page/contact.html,
+    page/references.html,
+    page/spectacle/bergerac.html,
+    page/spectacle/doudou.html,
+    page/spectacle/entre-acte.html,
+    page/spectacle/circus.html,
+    page/spectacle/miroir.html,
+    page/spectacle/astronautre.html,
+    page/spectacle/pgcirque.html,
+    page/spectacle/pere-noel.html, page/spectacle/fontaine.html, page/spectacle/microcircus.html,
+    page/animation/peluches.html,
+    page/animation/chateau.html,
+    page/animation/royaume.html,
+    page/animation/ballons.html,
+    page/spectacle/fiche/bergerac.html,
+    page/spectacle/fiche/doudou.html,
+    page/spectacle/fiche/entre-acte.html,
+    page/spectacle/fiche/circus.html,
+    page/spectacle/fiche/miroir.html,
+    page/spectacle/fiche/astronautre.html,
+    page/spectacle/fiche/pere-noel.html
+
+=== 2. CSS responsive introuvable depuis index.html ===
+index.html -> ../css/responsive.css  (devrait etre css/responsive.css ; le fichier existe a la racine)
+
+=== 3. js/app.js mal reference ===
+page/contact.html -> js/app.js (attendu ../js/app.js)
+page/spectacle/*.html (bergerac, doudou, entre-acte, miroir, pgcirque, fontaine) -> js/app.js (attendu ../../js/app.js)
+page/spectacle/circus.html -> ../js/app.js (attendu ../../js/app.js)
+page/animation/*.html (peluches, chateau, royaume) -> js/app.js (attendu ../../js/app.js)
+page/spectacle/fiche/*.html (7 fiches) -> js/app.js (attendu ../../../js/app.js)
+
+=== 4. Images / assets mal references ou absents ===
+index.html -> ../css/responsive.css (voir 2)
+page/spectacle/circus.html -> ../assets/images/Logo_TAM_2026.png (attendu ../../assets/...)
+page/spectacle/microcircus.html -> ../assets/images/Logo_TAM_2026.png (attendu ../../assets/...)
+page/animation/peluches.html, chateau.html, royaume.html, ballons.html -> ../assets/images/Logo_TAM_2026.png (attendu ../../assets/...)
+page/animation/royaume.html -> assets/chateau-gonflable.jpg (fichier inexistant nulle part)
+page/spectacle/fiche/circus.html -> ../../../assets/images/spectacle/Fiche/Circus.avif (le fichier n'existe pas ; dossier = Astronautre, Bergerac, Doudou, entre-Acte, Fontaine, Mascote, Miroir)
+page/spectacle/fiche/pere-noel.html -> ../../../assets/images/spectacle/Fiche/pere-noel.avif (le fichier n'existe pas)
+
+=== 5. page/spectacle/bergerac.html : plusieurs liens de navigation mal prefixes ===
+persos/bergerac.html (inexistant), videos/bergerac.html (inexistant), ../../contact.html (attendu ../contact.html), ../../spectacles.html (attendu ../spectacles.html), + index.html et js/app.js (voir 1 et 3)
+
+=== 6. page/spectacles.html ===
+article href="../spectacle-bergerac.html" (attendu spectacle/bergerac.html ; de plus href sur <article> n'est pas un lien cliquable)
++ index.html (voir 1)
+
+=== 7. Pages /page/animation/*.html : liens de nav en racine au lieu du dossier parent ===
+contact.html (attendu ../contact.html), animations.html (attendu ../animations.html) sur peluches, chateau, royaume, ballons
+
+=== 8. page/spectacle/{pgcirque,fontaine}.html : liens vers contact.html / spectacles.html ==
+pgcirque.html -> contact.html (attendu ../contact.html)
+fontaine.html -> contact.html (attendu ../contact.html), spectacles.html (attendu ../spectacles.html)
+
+=== 9. legal.html : menu et lien Mentions legales ===
+spectacles.html, entre-sort.html, rue.html, animations.html, contact.html, references.html (attendu page/xxx.html)
+../../legal.html (attendu legal.html ou #)
+
+=== 10. Points hors balisage (non comptes dans les 129) ===
+- page/mention.html existe mais est VIDE (0 octet) : toutes les pages y renvoient pour « Mentions légales ».
+- data/spectacles.json : les 14 champs "image" (assets/bergerac.jpg, etc.) pointent vers des chemins inexistants (les images sont sous assets/images/...) ; fetch('data/spectacles.json') n'est valide que depuis la racine.
+- stephane.html n'est atteint par aucun lien depuis index.html.
+- Aucun lien externe http(s) dans les pages (1 seul ignore).
+
+Fichiers hors perimetre ignores : 0legacy/, site/, test/ (archives).
