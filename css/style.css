@@ -796,6 +796,17 @@ border-right: 0;
   box-shadow: var(--shadow);
 }
 
+/* Lien bio */
+.lien-bio {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.lien-bio:hover,
+.lien-bio:focus {
+  color: var(--rouge);
+}
+
 /* Stephane */
 .bio {
   display: grid;
