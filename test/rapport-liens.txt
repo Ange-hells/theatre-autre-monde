@@ -6,34 +6,36 @@ Genere le 2026-12-29 — script : node test/check-liens.mjs .
 === 1. Lien logo « Retour accueil » (index.html) mal relatif — pages dans /page/ et sous-dossiers ===
 Le logo pointe vers index.html (relatif au dossier courant) au lieu de ../index.html ou ../../index.html.
 Pages concernees :
-    page/spectacles.html,
-    page/entre-sort.html,
-    page/rue.html,
-    page/animations.html,
-    page/contact.html,
-    page/references.html,
-    page/spectacle/bergerac.html,
-    page/spectacle/doudou.html,
-    page/spectacle/entre-acte.html,
-    page/spectacle/circus.html,
-    page/spectacle/miroir.html,
-    page/spectacle/astronautre.html,
-    page/spectacle/pgcirque.html,
-    page/spectacle/pere-noel.html, page/spectacle/fontaine.html, page/spectacle/microcircus.html,
-    page/animation/peluches.html,
-    page/animation/chateau.html,
-    page/animation/royaume.html,
-    page/animation/ballons.html,
-    page/spectacle/fiche/bergerac.html,
-    page/spectacle/fiche/doudou.html,
-    page/spectacle/fiche/entre-acte.html,
-    page/spectacle/fiche/circus.html,
-    page/spectacle/fiche/miroir.html,
-    page/spectacle/fiche/astronautre.html,
-    page/spectacle/fiche/pere-noel.html
+    page/spectacles.html, OK
+    page/entre-sort.html, OK
+    page/rue.html, OK
+    page/animations.html, OK
+    page/contact.html, OK
+    page/references.html, OK
+    page/spectacle/bergerac.html, OK
+    page/spectacle/doudou.html, OK
+    page/spectacle/entre-acte.html, OK
+    page/spectacle/circus.html, OK
+    page/spectacle/miroir.html, OK
+    page/spectacle/astronautre.html, OK
+    page/spectacle/pgcirque.html, OK
+    page/spectacle/pere-noel.html, OK
+    page/spectacle/fontaine.html, OK
+    page/spectacle/microcircus.html, OK
+    page/animation/peluches.html, OK
+    page/animation/chateau.html, OK
+    page/animation/royaume.html, OK
+    page/animation/ballons.html, OK
+    page/spectacle/fiche/bergerac.html, OK
+    page/spectacle/fiche/doudou.html, OK
+    page/spectacle/fiche/entre-acte.html, OK
+    page/spectacle/fiche/circus.html, OK
+    page/spectacle/fiche/miroir.html, OK
+    page/spectacle/fiche/astronautre.html, OK
+    page/spectacle/fiche/pere-noel.html, OK
 
 === 2. CSS responsive introuvable depuis index.html ===
-index.html -> ../css/responsive.css  (devrait etre css/responsive.css ; le fichier existe a la racine)
+index.html -> ../css/responsive.css  (devrait etre css/responsive.css ; le fichier existe a la racine), OK
 
 === 3. js/app.js mal reference ===
 page/contact.html -> js/app.js (attendu ../js/app.js)
@@ -56,18 +58,18 @@ persos/bergerac.html (inexistant), videos/bergerac.html (inexistant), ../../cont
 
 === 6. page/spectacles.html ===
 article href="../spectacle-bergerac.html" (attendu spectacle/bergerac.html ; de plus href sur <article> n'est pas un lien cliquable)
-+ index.html (voir 1)
++ index.html (voir 1), OK
 
 === 7. Pages /page/animation/*.html : liens de nav en racine au lieu du dossier parent ===
-contact.html (attendu ../contact.html), animations.html (attendu ../animations.html) sur peluches, chateau, royaume, ballons
+contact.html (attendu ../contact.html), animations.html (attendu ../animations.html) sur peluches, chateau, royaume, ballons, OK
 
 === 8. page/spectacle/{pgcirque,fontaine}.html : liens vers contact.html / spectacles.html ==
-pgcirque.html -> contact.html (attendu ../contact.html)
-fontaine.html -> contact.html (attendu ../contact.html), spectacles.html (attendu ../spectacles.html)
+pgcirque.html -> contact.html (attendu ../contact.html), OK
+fontaine.html -> contact.html (attendu ../contact.html), spectacles.html (attendu ../spectacles.html), OK
 
 === 9. legal.html : menu et lien Mentions legales ===
 spectacles.html, entre-sort.html, rue.html, animations.html, contact.html, references.html (attendu page/xxx.html)
-../../legal.html (attendu legal.html ou #)
+../../legal.html (attendu legal.html ou #), OK
 
 === 10. Points hors balisage (non comptes dans les 129) ===
 - page/mention.html existe mais est VIDE (0 octet) : toutes les pages y renvoient pour « Mentions légales ».
