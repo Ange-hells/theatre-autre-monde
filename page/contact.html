@@ -63,7 +63,7 @@
           </div>
           <div class="form-group">
             <label for="structure">Structure ou Organisateur *</label>
-            <input type="text" id="structure" name="structure">
+            <input type="text" id="structure" name="structure" required>
           </div>
         </div>
         <div class="form-row">
@@ -73,17 +73,17 @@
           </div>
           <div class="form-group">
             <label for="adresse">Le spectacle ou l'animation désirés *</label>
-            <select>
+            <select required>
               <option value=""></option>
-              <option value="">Bergerac</option>
-              <option value="">Dis-moi, Doudou... ?</option>
-              <option value="">Miroir, mon beau miroir</option>
-              <option value="">L'Astronautre</option>
-              <option value="">Si La Fontaine m'était conté ?</option>
-              <option value="">Entre-sort</option>
-              <option value="">Spectacle de rue</option>
-              <option value="">Animations</option>
-              <option value="">Plusieurs, à définir</option>
+              <option value="Bergerac">Bergerac</option>
+              <option value="Dis-moi, Doudou... ?">Dis-moi, Doudou... ?</option>
+              <option value="Miroir, mon beau miroir">Miroir, mon beau miroir</option>
+              <option value="L'Astronautre">L'Astronautre</option>
+              <option value="Si La Fontaine m'était conté ?">Si La Fontaine m'était conté ?</option>
+              <option value="Entre-sort">Entre-sort</option>
+              <option value="Spectacle de rue">Spectacle de rue</option>
+              <option value="Animations">Animations</option>
+              <option value="Plusieurs, à définir">Plusieurs, à définir</option>
             </select>
           </div>
         </div>
@@ -117,6 +117,7 @@
           <textarea id="message" name="message"></textarea>
         </div>
         <button type="submit" class="btn-submit">Envoyer</button>
+        <p id="form-status"></p>
       </form>
     </div>
   </div>
@@ -127,6 +128,7 @@
   <a href="../legal.html">Mentions légales</a>
 </footer>
 
+<script src="js/contact"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
